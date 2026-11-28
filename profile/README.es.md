@@ -18,7 +18,7 @@ Los juegos y las aplicaciones que embeben AngelScript lo usan para ejecutar cód
 
 - **Editor:** instala [Angelscript](https://marketplace.visualstudio.com/items?itemName=Gaftherman.angelscript-gaftherman) desde el Marketplace de VS Code.
 - **Terminal:** instala el [CLI](https://github.com/angelscript-tools/angelscript-cli/releases) y ejecuta `angelscript hello.as`.
-- **Agentes de IA:** en Claude Code, ejecuta `/plugin marketplace add angelscript-tools/angelscript-agent-kit`.
+- **Agentes de IA:** añade el servidor MCP con `npx -y @angelscript-tools/mcp`, o instala la skill y el servidor juntos desde [angelscript-agent-kit](https://github.com/angelscript-tools/angelscript-agent-kit) para Claude Code, Codex, Gemini CLI o Antigravity.
 
 ## Proyectos
 
@@ -29,7 +29,8 @@ Los juegos y las aplicaciones que embeben AngelScript lo usan para ejecutar cód
 | [angelscript-dap](https://github.com/angelscript-tools/angelscript-dap) | Servidor Debug Adapter Protocol: breakpoints, paso a paso, pila de llamadas, variables | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-dap?label=) |
 | [angelscript-jit](https://github.com/angelscript-tools/angelscript-jit) | Compilador JIT sobre MIR, de 6 a 11 veces más rápido que el intérprete en código con mucho cálculo | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-jit?label=) |
 | [angelscript-engine](https://github.com/angelscript-tools/angelscript-engine) | Compilaciones parcheadas del SDK de AngelScript con SHA-256 fijados, de AngelScript 2.20 a 2.39 | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-engine?label=) |
-| [angelscript-agent-kit](https://github.com/angelscript-tools/angelscript-agent-kit) | Skill y configuración MCP para que los agentes de IA lean, escriban y validen AngelScript | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-agent-kit?label=) |
+| [angelscript-mcp](https://github.com/angelscript-tools/angelscript-mcp) | Servidor MCP: comprobación de compilación, búsqueda de símbolos y consulta de la API del anfitrión para agentes de IA | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-mcp?label=) |
+| [angelscript-agent-kit](https://github.com/angelscript-tools/angelscript-agent-kit) | Skill e instalaciones en un paso del servidor MCP para Claude Code, Codex, Gemini CLI y Antigravity | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-agent-kit?label=) |
 | [tree-sitter-angelscript](https://github.com/angelscript-tools/tree-sitter-angelscript) | Gramática tree-sitter para AngelScript | |
 | [angelscript-debugger-example](https://github.com/angelscript-tools/angelscript-debugger-example) | Plantilla de host que muestra cómo integrar el depurador | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-debugger-example?label=) |
 | [mir](https://github.com/angelscript-tools/mir) | Fork de MIR con las correcciones que necesita el JIT | |
