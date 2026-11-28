@@ -1,11 +1,24 @@
-<h1 align="center">AngelScript Tools</h1>
+# AngelScript Tools
 
-<p align="center">Herramientas de código abierto para <a href="https://www.angelcode.com/angelscript/">AngelScript</a>: soporte de editor, ejecución desde la línea de comandos, depurador, compilador JIT y skills para agentes de IA.</p>
+**[English](README.md)** | **[Español](README.es.md)**
+
+[![Marketplace](https://vsmarketplacebadges.dev/version-short/Gaftherman.angelscript-gaftherman.svg)](https://marketplace.visualstudio.com/items?itemName=Gaftherman.angelscript-gaftherman)
+[![Visual Studio Marketplace Installs](https://vsmarketplacebadges.dev/installs-short/Gaftherman.angelscript-gaftherman.svg)](https://marketplace.visualstudio.com/items?itemName=Gaftherman.angelscript-gaftherman)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![XERJ Corpus Hub contributor](https://img.shields.io/badge/XERJ%20Corpus%20Hub-contributor-1f6feb)](https://hub.xerj.org/contributors/Gaftherman)
+
+Herramientas de código abierto para [AngelScript](https://www.angelcode.com/angelscript/): soporte de editor, ejecución desde la línea de comandos, depurador, compilador JIT y skills para agentes de IA.
+
+Los juegos y las aplicaciones que embeben AngelScript lo usan para ejecutar código de plugins y mods. Estos proyectos dan a esos scripts las herramientas que otros lenguajes ya tienen.
 
 <p align="center"><img src="https://raw.githubusercontent.com/angelscript-tools/angelscript-lsp/main/client/images/hover.gif" alt="Documentación al pasar el cursor sobre una llamada a un método en VS Code" width="720"></p>
-<p align="center"><em>Pasa el cursor sobre una llamada a un método en VS Code para ver su documentación.</em></p>
+<p align="center"><em>Pasa el cursor sobre una llamada a un método para ver su documentación.</em></p>
 
-[English](https://github.com/angelscript-tools/.github/blob/main/profile/README.md) | **Español**
+## Instalación
+
+- **Editor:** instala [Angelscript](https://marketplace.visualstudio.com/items?itemName=Gaftherman.angelscript-gaftherman) desde el Marketplace de VS Code.
+- **Terminal:** instala el [CLI](https://github.com/angelscript-tools/angelscript-cli/releases) y ejecuta `angelscript hello.as`.
+- **Agentes de IA:** en Claude Code, ejecuta `/plugin marketplace add angelscript-tools/angelscript-agent-kit`.
 
 ## Proyectos
 
@@ -19,8 +32,9 @@
 | [angelscript-agent-kit](https://github.com/angelscript-tools/angelscript-agent-kit) | Skill y configuración MCP para que los agentes de IA lean, escriban y validen AngelScript | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-agent-kit?label=) |
 | [tree-sitter-angelscript](https://github.com/angelscript-tools/tree-sitter-angelscript) | Gramática tree-sitter para AngelScript | |
 | [angelscript-debugger-example](https://github.com/angelscript-tools/angelscript-debugger-example) | Plantilla de host que muestra cómo integrar el depurador | ![release](https://img.shields.io/github/v/release/angelscript-tools/angelscript-debugger-example?label=) |
+| [mir](https://github.com/angelscript-tools/mir) | Fork de MIR con las correcciones que necesita el JIT | |
 
-## Míralo funcionar
+## Ejemplos
 
 <table>
   <tr>
@@ -45,16 +59,26 @@
   </tr>
 </table>
 
-## Inicio rápido
+## Soporte
 
-- **Editor:** instala [Angelscript](https://marketplace.visualstudio.com/items?itemName=Gaftherman.angelscript-gaftherman) desde el Marketplace de VS Code.
-- **Terminal:** instala el [CLI](https://github.com/angelscript-tools/angelscript-cli/releases) y ejecuta `angelscript hello.as`.
-- **Agentes de IA:** en Claude Code, ejecuta `/plugin marketplace add angelscript-tools/angelscript-agent-kit`.
+Abre un issue en el repositorio que corresponda al problema. Cada repositorio tiene su propio `CONTRIBUTING.md`.
 
-## Contribuir
+## Relacionados
 
-Cada repositorio tiene su propio `CONTRIBUTING.md`. Abre un issue en el repositorio que corresponda al problema.
+| Proyecto | Uso |
+| --- | --- |
+| [AngelScript](https://www.angelcode.com/angelscript/) | El lenguaje de scripting al que apuntan estos proyectos |
+| [MIR](https://github.com/vnmakarov/mir) | El runtime sobre el que se construye el JIT |
 
 ## Créditos
 
-[AngelScript](https://github.com/anjo76/angelscript) es de Andreas Jönsson (licencia zlib). Cada repositorio indica su licencia y sus avisos de terceros.
+| Proyecto | Licencia | Uso |
+| --- | --- | --- |
+| [AngelScript](https://github.com/anjo76/angelscript) de Andreas Jönsson | zlib | El lenguaje y su runtime |
+| [angelsea](https://github.com/asumagic/angelsea) de asumagic | BSD-2-Clause | El JIT del que parte este repositorio |
+| [Relrin/tree-sitter-angelscript](https://github.com/Relrin/tree-sitter-angelscript) | BSD-3-Clause | La gramática de la que parte este repositorio |
+| [MIR](https://github.com/vnmakarov/mir) de Vladimir Makarov | MIT | Generador de código del JIT |
+
+## Licencia
+
+Cada repositorio tiene su propia licencia: MIT en la mayoría, BSD-2-Clause en angelscript-jit y BSD-3-Clause en tree-sitter-angelscript.
